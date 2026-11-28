@@ -95,6 +95,12 @@
                         <div class="menu-dropdown show" id="nurse-menu-collapse">
                             <ul class="nav nav-sm flex-column">
                                 <li class="nav-item">
+                                    <a href="<?= base_url('Orderportal/Home/placeOrder') ?>" class="nav-link">
+                                        <i class="ri-shopping-cart-line me-2"></i>
+                                        <span>Place Order</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
                                     <a href="<?= base_url('Orderportal/Patient/Onboarding') ?>" class="nav-link">
                                         <i class="ri-user-add-line me-2"></i>
                                         <span>View Person Details</span>

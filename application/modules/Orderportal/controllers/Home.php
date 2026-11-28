@@ -166,8 +166,9 @@ class Home extends MY_Controller {
 		}else if($groupId == 2){
 		    $this->dashboardChef();
 		}else if($groupId == 3){
-		    $this->dashboardNurse();
-			
+		    redirect('Orderportal/Hospitalconfig/List');
+		    return;
+
 		}else if($groupId == 6){
 		    // pass true to load reception screen*(where all patent can place order) rather than nurse portal
 		    $this->dashboardNurse(true);
@@ -184,6 +185,11 @@ class Home extends MY_Controller {
 
     }
     
+    public function placeOrder()
+    {
+        $this->dashboardNurse();
+    }
+
     public function dashboardChef(){
         
         $currentHour = date('H'); // Get current hour (24-hour format)
